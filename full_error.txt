@@ -1,0 +1,26 @@
+Error: Cannot find module 'socket.io'
+Require stack:
+- C:\Users\khushboo\Desktop\uber-video-main\Backend\socket.js
+- C:\Users\khushboo\Desktop\uber-video-main\Backend\controllers\ride.controller.js
+- C:\Users\khushboo\Desktop\uber-video-main\Backend\routes\ride.routes.js
+- C:\Users\khushboo\Desktop\uber-video-main\Backend\app.js
+- C:\Users\khushboo\Desktop\uber-video-main\Backend\server.js
+- C:\Users\khushboo\Desktop\uber-video-main\Backend\debug_runner.js
+Error: Cannot find module 'socket.io'
+Require stack:
+- C:\Users\khushboo\Desktop\uber-video-main\Backend\socket.js
+- C:\Users\khushboo\Desktop\uber-video-main\Backend\controllers\ride.controller.js
+- C:\Users\khushboo\Desktop\uber-video-main\Backend\routes\ride.routes.js
+- C:\Users\khushboo\Desktop\uber-video-main\Backend\app.js
+- C:\Users\khushboo\Desktop\uber-video-main\Backend\server.js
+- C:\Users\khushboo\Desktop\uber-video-main\Backend\debug_runner.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (C:\Users\khushboo\Desktop\uber-video-main\Backend\socket.js:1:18)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
